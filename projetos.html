@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projetos de Gabriel Peixoto - Portfólio">
+    <title>Meus Projetos - Gabriel Peixoto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1><a href="index.html"></a></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Início</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="projetos.html" class="active">Projetos</a></li>
+                    <li><a href="index.html#skills">Habilidades</a></li>
+                    <li><a href="index.html#contact">Contato</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema"></button>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="projects-page">
+        <div class="container">
+            <a href="index.html#projects" class="btn btn-small btn-outline" style="margin-bottom: 2rem; display: inline-block;">← Voltar</a>
+            <h1 class="page-title">Dashboard de Projetos MC Sonae</h1>
+            <p class="page-description">Sistema completo de visualização e gerenciamento de projetos desenvolvido para a MC Sonae realizado para a disciplina de Projetos 2 do curso de Cibersegurança.</p>
+
+            <div style="margin: 2rem 0;">
+                <img src="imagens/Projeto - Dashboard Geral.png" alt="Dashboard MC Sonae" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            </div>
+
+            <section class="about-intro" style="margin: 3rem 0;">
+                <h2>Sobre o Projeto</h2>
+                <p>O Dashboard de Projetos MC Sonae é um sistema completo que extrai, processa e visualiza dados de projetos de forma inteligente. Desenvolvido para facilitar o acompanhamento e análise de múltiplos projetos simultaneamente.</p>
+            </section>
+
+            <section style="margin: 3rem 0;">
+                <h2>Funcionalidades Principais</h2>
+                <div class="interests-grid">
+                    <div class="interest-card">
+                        <h3>Extração Multi-Formato</h3>
+                        <p>O sistema lê e processa dados de diferentes formatos: Excel (.xlsx), PDF (.pdf) e Word (.docx), consolidando tudo em um único banco de dados.</p>
+                    </div>
+                    <div class="interest-card">
+                        <h3>Armazenamento Inteligente</h3>
+                        <p>Utiliza SQLite para armazenar os dados com lógica de atualização automática, evitando duplicações e mantendo informações sempre atualizadas.</p>
+                    </div>
+                    <div class="interest-card">
+                        <h3>Insights com IA</h3>
+                        <p>Processamento automatizado com inteligência artificial para gerar insights e análises sobre os projetos cadastrados.</p>
+                    </div>
+                    <div class="interest-card">
+                        <h3>Visualização Interativa</h3>
+                        <p>Dashboard completo com gráficos, filtros dinâmicos, busca por projetos e exportação de dados em CSV.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-journey" style="margin: 3rem 0;">
+                <h2>Etapas de Desenvolvimento</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>1. Extração de Dados (ETL)</h3>
+                            <p>Desenvolvimento de leitores especializados para extrair informações de planilhas Excel, relatórios em PDF e documentos Word, processando e padronizando os dados.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>2. Banco de Dados</h3>
+                            <p>Criação da estrutura do banco SQLite com lógica UPSERT (atualiza ou insere), garantindo integridade e evitando duplicações nos dados dos projetos.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>3. Processamento com IA</h3>
+                            <p>Implementação de processador de inteligência artificial (T5-small) para gerar insights automáticos e análises sobre os dados dos projetos.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>4. Interface do Dashboard</h3>
+                            <p>Desenvolvimento da interface interativa com Streamlit, incluindo páginas de visão geral, lista de projetos, detalhes individuais e insights de IA, com gráficos e filtros dinâmicos.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section style="margin: 3rem 0;">
+                <h2>Tecnologias Utilizadas</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Backend</h3>
+                        <ul>
+                            <li>Python 3.13</li>
+                            <li>SQLite</li>
+                            <li>Pandas</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <ul>
+                            <li>Streamlit</li>
+                            <li>Plotly</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>IA & ETL</h3>
+                        <ul>
+                            <li>Transformers (T5)</li>
+                            <li>openpyxl</li>
+                            <li>PyMuPDF</li>
+                            <li>python-docx</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section style="margin: 3rem 0;">
+                <h2>Capturas de Tela do Projeto</h2>
+                <div style="margin: 2rem 0;">
+                    <h3 style="margin-bottom: 1rem;">Dashboard Geral</h3>
+                    <img src="imagens/Projeto - Dashboard Geral.png" alt="Dashboard Geral" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 2rem;">
+                    
+                    <h3 style="margin-bottom: 1rem;">Lista de Projetos</h3>
+                    <img src="imagens/Projeto - Lista de Projetos.png" alt="Lista de Projetos" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                </div>
+            </section>
+
+            <section class="about-values" style="margin: 3rem 0;">
+                <h2>Resultados Alcançados</h2>
+                <ul class="values-list">
+                    <li>
+                        <strong>Automação Completa:</strong> Sistema automatizado de extração, processamento e visualização de dados de projetos.
+                    </li>
+                    <li>
+                        <strong>Interface Intuitiva:</strong> Dashboard fácil de usar com filtros dinâmicos, busca e exportação de dados.
+                    </li>
+                    <li>
+                        <strong>Insights Inteligentes:</strong> Análises automáticas geradas por IA para auxiliar na tomada de decisões.
+                    </li>
+                    <li>
+                        <strong>Escalabilidade:</strong> Arquitetura preparada para expansão com novas funcionalidades e integrações.
+                    </li>
+                </ul>
+            </section>
+
+            <section class="projects-cta">
+                <h2>Acesse o Projeto</h2>
+                <p>Confira o código completo e a documentação no GitHub.</p>
+                <a href="https://github.com/SieczkoBR/projeto-sonae-scraper" class="btn btn-primary" target="_blank">Ver no GitHub</a>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Gabriel Peixoto</p>
+            <div class="social-links">
+                <a href="https://github.com/gabrielpferreira15" target="_blank" aria-label="GitHub">GitHub</a>
+                <a href="https://www.linkedin.com/in/gabriel-peixoto-ferreira/" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
